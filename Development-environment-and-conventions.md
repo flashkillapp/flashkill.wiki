@@ -7,7 +7,8 @@
 
 # Setup your flashkill development environment
 
-* Clone the repository from `git clone git@github.com:flashkillapp/flashkill.git`
+* Fork the `flashkillapp/flashkill` repository to your github account
+* Clone the github repository with `git clone https://github.com/[your account name]/flashkill`
 * You are likely already running the production version of the extension in your main browser. To have a comparison all the time and to distinguish between the development and production versions more easily, we suggest to use a different browser for development. If chrome is your main browser, consider downloading [chromium](https://www.chromium.org/) but make sure that the extension also runs in firefox before you commit your changes.
 * The directory that you should load as an unpacked extension into your browser is the `src` directory.
 In chrome you simply choose the directory, in firefox you choose the `manifest.json` files as the source.
@@ -65,3 +66,10 @@ You are of course also welcome to just code away and implement your own ideas an
 
 # Commit your changes
 
+* If you start development on a new issue, it might be a good idea to leave a comment, that you are looking into this and keep an eye on the conversation going foreward.
+* Make sure you have the latest version of `flashkillapp/flashkill/master` and branch off from it with `git checkout -b short-description-of-the-issue`.
+* After you made changes to your code and want to commit them, please write [a descriptive commit message](https://chris.beams.io/posts/git-commit/).
+* It's good practice to make your branch a remote branch as soon as you do your first commit. To do so use `git push -u origin short-description-of-the-issue`. This will ensure that all future pushes on this local branch will go to the remote branch for this feature.
+* If you are done and have tested the extension, you can create a pull request to the `flashkillapp/flashkill` repository. Visit `https://github.com/[your github username]/flashkill/branches` and click `New pull request`, on the remote branch you were working on. Make sure that you select `base repository: flashkillapp/flashkill` and `base: master`.
+* Give the pull request some short descriptive title and use the body to describe on a high level what changes you made. Be sure to include something like "Resolves #13" in the body if you worked on resolving issue 13.
+* After you created the pull request, we will take a look at your changes and hopefully be able to integrate them into the production version of the extension 😃.
