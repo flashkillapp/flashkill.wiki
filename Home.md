@@ -2,7 +2,7 @@ Welcome to the flashkill wiki!
 
 # For End-Users
 
-[Manual browser extension install](https://github.com/flashkillapp/flashkill/wiki/Manual-browser-extension-install)
+[Manual browser extension installation](https://github.com/flashkillapp/flashkill/wiki/Manual-browser-extension-installation)
 
 # For Contributors
 
