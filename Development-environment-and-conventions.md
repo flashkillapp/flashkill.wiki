@@ -1,18 +1,18 @@
 # What do you need to know to contribute
 
 * Well, `git` obviously 😄
-* Some `JavaScript` and `HTML` knowledge will be usefull
+* Some `JavaScript` and `HTML` knowledge will be useful
 * Know your way around the Browser debugging tools
 * Most of what you need to know about browser extensions is described below
-* The english language. You will have noticed by now, that we decided to keep everything, be it code, commit messages or documentation, in english. Even though the extension is only used by the german CS community, the contents of this repository could be helpful to anyone around the world. But only in english 😃 
+* The English language. You will have noticed by now, that we decided to keep everything, be it code, commit messages or documentation, in English. Even though the extension is only used by the German CS community, the contents of this repository could be helpful to anyone around the world. But only in English 😃.
 
 # Setup your flashkill development environment
 
-* Fork the `flashkillapp/flashkill` repository to your github account
-* Clone the github repository with `git clone https://github.com/[your account name]/flashkill`
-* You are likely already running the production version of the extension in your main browser. To have a comparison all the time and to distinguish between the development and production versions more easily, we suggest to use a different browser for development. If chrome is your main browser, consider downloading [chromium](https://www.chromium.org/) but make sure that the extension also runs in firefox before you commit your changes.
+* Fork the `flashkillapp/flashkill` repository to your GitHub account
+* Clone the GitHub repository
+* You are likely already running the production version of the extension in your main browser. To have a comparison all the time and to distinguish between the development and production versions more easily, we suggest to use a different browser for development. If Chrome is your main browser, consider downloading [Chromium](https://www.chromium.org/) but make sure that the extension also runs in Firefox before you commit your changes.
 * The directory that you should load as an unpacked extension into your browser is the `src` directory.
-In chrome you simply choose the directory, in firefox you choose the `manifest.json` files as the source.
+In Chrome you simply choose the directory, in Firefox you choose the `manifest.json` file as the source.
 For detailed instructions please checkout [this wiki post](https://github.com/flashkillapp/flashkill/wiki/Manual-browser-extension-install#import-the-extracted-extension-into-your-browser).
 
 # Navigating the extension code
@@ -24,13 +24,13 @@ We aim to maintain a directory structure as close to the industry standards as p
 This is where all the extension code, that is everything that you actually load into the browser, lies.
 The directories `icons` and `thirdParty` are pretty uninteresting, you don't really touch those.
 The most interesting things happen in the `scripts` directory, all `JavaScript` code goes in there.
-Appart from that you will find the `popup.html` and `.css` files which describe the popup window that appears when you click on the flashkill logo amongst your browser extensions. There is a `.js` file for the popup window as well and of course it is located in the `scripts` directory 😄.
+Apart from that you will find the `popup.html` and `.css` files which describe the popup window that appears when you click on the flashkill logo among your browser extensions. There is a `.js` file for the popup window as well and of course it is located in the `scripts` directory 😄.
 
-And then there is one more file. The `manifest.json`, the heard of the browser extension.
+And then there is one more file. The `manifest.json`, the heart of the browser extension.
 
 ## `manifest.json`
 
-This file defines the extension, giving it a name, a version, listing its permissions and telling the browser when to execude which script. There are two different types of scripts defined, the `background` and the `content` scripts.
+This file defines the extension, giving it a name, a version, listing its permissions and telling the browser when to execute which script. There are two different types of scripts defined, the `background` and the `content` scripts.
 
 ### `background` scripts
 
@@ -46,7 +46,7 @@ These scripts are loaded each time you visit one of the pages the extension has 
 
 ### `content` scripts
 
-The `content` scripts on the other hand have access to the DOM and it is in here where we add elements such as the faceit elo and faceit level images into the page. You can see that they are paired with a match string, which describes the urls this script should be loaded on.
+The `content` scripts on the other hand have access to the DOM and it is in here where we add elements such as the FACEIT elo and FACEIT level images into the page. You can see that they are paired with a match string, which describes the URLs this script should be loaded on.
 
 ```json
 "content_scripts": [
@@ -61,13 +61,13 @@ The `content` scripts on the other hand have access to the DOM and it is in here
 
 # What to contribute
 
-We keep track of all the known issues on [this board](https://github.com/flashkillapp/flashkill/projects/1). By looking at the issues on the board you get a view on what we already filtered out to be issues to be worked on and usually some clear description of what has to be done to fix the issue. We even mark issues with [good first issue](https://github.com/flashkillapp/flashkill/projects/1?card_filter_query=label%3A%22good+first+issue%22) if we consider an issue to be solvable without too much knowledge about the extension code.
+We keep track of all the known issues on [this board](https://github.com/flashkillapp/flashkill/projects/1). By looking at the issues on the board you get an overview on what we already filtered out to be issues to be worked on and usually some clear description of what has to be done to fix the issue. We even mark issues with [good first issue](https://github.com/flashkillapp/flashkill/projects/1?card_filter_query=label%3A%22good+first+issue%22) if we consider an issue to be solvable without too much knowledge about the extension's code.
 
-You are of course also welcome to just code away and implement your own ideas and enhancements into the this extension. Please let us know if you came up with something amazing 😮 
+You are of course also welcome to just code away and implement your own ideas and enhancements into the extension. Please let us know if you came up with something amazing 😮.
 
 # Commit your changes
 
-* If you start development on a new issue, it might be a good idea to leave a comment, that you are looking into this and keep an eye on the conversation going foreward.
+* If you start developing on a new issue, it might be a good idea to leave a comment, that you are looking into this and keep an eye on the conversation going forward.
 * Make sure you have the latest version of `flashkillapp/flashkill/master` and branch off from it with `git checkout -b short-description-of-the-issue`.
 * After you made changes to your code and want to commit them, please write [a descriptive commit message](https://chris.beams.io/posts/git-commit/).
 * It's good practice to make your branch a remote branch as soon as you do your first commit. To do so use `git push -u origin short-description-of-the-issue`. This will ensure that all future pushes on this local branch will go to the remote branch for this feature.
