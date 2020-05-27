@@ -13,7 +13,7 @@
 * You are likely already running the production version of the extension in your main browser. To have a comparison all the time and to distinguish between the development and production versions more easily, we suggest to use a different browser for development. If Chrome is your main browser, consider downloading [Chromium](https://www.chromium.org/) but make sure that the extension also runs in Firefox before you commit your changes.
 * The directory that you should load as an unpacked extension into your browser is the `src` directory.
 In Chrome you simply choose the directory, in Firefox you choose the `manifest.json` file as the source.
-For detailed instructions please checkout [this wiki post](https://github.com/flashkillapp/flashkill/wiki/Manual-browser-extension-install#import-the-extracted-extension-into-your-browser).
+For detailed instructions please checkout [this wiki post](https://github.com/flashkillapp/flashkill/wiki/Manual-browser-extension-installation#import-the-extracted-extension-into-your-browser).
 
 # Navigating the extension code
 
