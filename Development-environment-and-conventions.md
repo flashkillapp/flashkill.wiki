@@ -3,8 +3,8 @@
 * Well, `git` obviously 😄
 * Some `JavaScript` and `HTML` knowledge will be usefull
 * Know your way around the Browser debugging tools
-* The english language. You will have noticed by now, that we decided to keep everything, be it code, commit messages or documentation in english.
 * Most of what you need to know about browser extensions is described below
+* The english language. You will have noticed by now, that we decided to keep everything, be it code, commit messages or documentation, in english. Even though the extension is only used by the german CS community, the contents of this repository could be helpful to anyone around the world. But only in english 😃 
 
 # Setup your flashkill development environment
 
