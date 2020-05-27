@@ -3,6 +3,7 @@
 * Well, `git` obviously 😄
 * Some `JavaScript` and `HTML` knowledge will be usefull
 * Know your way around the Browser debugging tools
+* The english language. You will have noticed by now, that we decided to keep everything, be it code, commit messages or documentation in english.
 * Most of what you need to know about browser extensions is described below
 
 # Setup your flashkill development environment
