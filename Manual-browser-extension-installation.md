@@ -10,7 +10,7 @@ If the current version is not available for your browser of choice yet or you wi
 ### Chrome
 * You will need some tool to extract the files from the zip like [7-Zip](https://www.7-zip.org/).
 * Move the `zip` file to where you plan to keep the extension directory, right click on it and choose `7-Zip` -> `Extract to "flashkill-extension-[your version]\"`.
-* You can not delete the `zip` file.
+* You can now delete the `zip` file.
 * Visit `chrome://extensions/` and enable the developer mode.
 * Click `Load unpacked extension` and choose the directory you created while unpacking the `zip`.
 
