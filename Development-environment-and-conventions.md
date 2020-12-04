@@ -1,17 +1,22 @@
 # What do you need to know to contribute
 
 * Well, `git` obviously 😄
-* Some `JavaScript` and `HTML` knowledge will be useful
+* Some `TypeScript` and `HTML` knowledge will be useful
 * Know your way around the Browser debugging tools
 * Most of what you need to know about browser extensions is described below
-* The English language. You will have noticed by now, that we decided to keep everything, be it code, commit messages or documentation, in English. Even though the extension is only used by the German CS community, the contents of this repository could be helpful to anyone around the world. But only in English 😃.
+* The english language. You will have noticed by now, that we decided to keep everything, be it code, commit messages or documentation, in English. Even though the extension is only used by the german CS community, the contents of this repository could be helpful to anyone around the world. But only in English 😃.
 
 # Setup your flashkill development environment
 
 * Fork the `flashkillapp/flashkill` repository to your GitHub account
 * Clone the GitHub repository
-* You are likely already running the production version of the extension in your main browser. To have a comparison all the time and to distinguish between the development and production versions more easily, we suggest to use a different browser for development. If Chrome is your main browser, consider downloading [Chromium](https://www.chromium.org/) but make sure that the extension also runs in Firefox before you commit your changes.
-* The directory that you should load as an unpacked extension into your browser is the `src` directory.
+* You are likely already running the production version of the extension in your main browser.
+To have a comparison all the time and to distinguish between the development and production versions more easily,
+we suggest to use a different browser for development.
+If Chrome is your main browser, consider downloading [Chromium](https://www.chromium.org/) but make sure
+that the extension also runs in Firefox before you commit your changes.
+* After you built the extension as described further down, you can load it into your browser.
+* Choose to add an unpacked extension from the `dist` directory.
 In Chrome you simply choose the directory, in Firefox you choose the `manifest.json` file as the source.
 For detailed instructions please checkout [this wiki post](https://github.com/flashkillapp/flashkill/wiki/Manual-browser-extension-installation#import-the-extracted-extension-into-your-browser).
 
@@ -19,18 +24,26 @@ For detailed instructions please checkout [this wiki post](https://github.com/fl
 
 We aim to maintain a directory structure as close to the industry standards as possible but if this is your first time writing a browser extension, this is hopefully a good introduction.
 
-## `src` directory
+## `dist` directory
 
-This is where all the extension code, that is everything that you actually load into the browser, lies.
+This is where all the extension code, that is everything that you actually load into the browser, lies/will lie.
+The files in this directory are meant to be mostly static.
 The directories `icons` and `thirdParty` are pretty uninteresting, you don't really touch those.
-The most interesting things happen in the `scripts` directory, all `JavaScript` code goes in there.
-Apart from that you will find the `popup.html` and `.css` files which describe the popup window that appears when you click on the flashkill logo among your browser extensions. There is a `.js` file for the popup window as well and of course it is located in the `scripts` directory 😄.
+Of course there are the `manifest.json` and the `popup` files that will be updated occasionally
+but nothing really interesting happens in this directory until you build the extension and the webpack files are generated.
+The `popup.html` and `.css` files describe the popup window that appears when you click on the flashkill logo
+among your browser extensions.
+There is a `.js` file for the popup window as well.
 
 And then there is one more file. The `manifest.json`, the heart of the browser extension.
 
 ## `manifest.json`
 
-This file defines the extension, giving it a name, a version, listing its permissions and telling the browser when to execute which script. There are two different types of scripts defined, the `background` and the `content` scripts.
+This file defines the extension, giving it a name, a version, listing its permissions and telling the browser
+when to execute which script.
+There are two different types of scripts defined, the `background` and the `content` scripts.
+We build all our source code into a single background script and will have a reference to a content script for
+each `index.ts` script in the `src` directory.
 
 ### `background` scripts
 
@@ -58,6 +71,27 @@ The `content` scripts on the other hand have access to the DOM and it is in here
   }
 ]
 ```
+
+## `src` directory
+
+This is where things get interesting.
+The directory is structured on where the scripts are injected.
+At the time of writing this, this only includes a top level content script and the team-page.
+There is also a directory for util functions that are not integrated anywhere but are used by the other scripts.
+
+### `index` scripts
+
+Because we want to export and import from different files into each other, we need to make sure that functions actually
+only get executed in a single file, otherwise importing from a file that also executes a function will trigger that function
+as well.
+
+## Build the extension
+
+The `webpack.config.js` file describes what is happening when you build the extension.
+There are entry points for all the non-util `background` scripts and the `index` scripts as content scripts.
+Usually when you build an application with webpack, you only have one output file.
+However, since we want to be able to use the functionality that the manifest provides of only loading, let's say the team-page,
+when you actually are on the team-page, we create one webpack file per functionality.
 
 # What to contribute
 
