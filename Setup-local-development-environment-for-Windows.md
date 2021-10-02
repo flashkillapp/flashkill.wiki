@@ -32,7 +32,7 @@ Launch Windows Terminal
 
 ![Adapt Default Settings](https://i.imgur.com/8FUh6Lr.png)
 
-![Start Ubuntu Terminal](https://i.imgur.com/i1GBrmL.png)
+![Start Ubuntu Terminal](https://i.imgur.com/w21404Y.png)
 
 # Commands to Run
 
