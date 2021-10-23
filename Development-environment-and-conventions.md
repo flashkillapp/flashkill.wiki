@@ -78,7 +78,7 @@ You are of course also welcome to just code away and implement your own ideas an
 # Commit your changes
 
 * If you start developing on a new issue, it might be a good idea to leave a comment, that you are looking into this and keep an eye on the conversation going forward.
-* Make sure you have the latest version of `flashkillapp/flashkill/master` and branch off from it with `git checkout -b [issue-number]-short-description-of-the-issue`.
+* Make sure you have the latest version of `flashkillapp/flashkill/master` and branch off from it with `git checkout -b [issue number]-short-description-of-the-issue`.
 * After you made changes to your code and want to commit them, please write [a descriptive commit message](https://chris.beams.io/posts/git-commit/).
 * It's good practice to make your branch a remote branch as soon as you do your first commit. To do so use `git push -u origin short-description-of-the-issue`. This will ensure that all future pushes on this local branch will go to the remote branch for this feature.
 * If you are done and have tested the extension, you can create a pull request to the `flashkillapp/flashkill` repository. Visit `https://github.com/[your github username]/flashkill/branches` and click `New pull request`, on the remote branch you were working on. Make sure that you select `base repository: flashkillapp/flashkill` and `base: master`.
