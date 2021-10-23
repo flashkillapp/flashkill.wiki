@@ -60,6 +60,15 @@ Note that the script is called `index.js` here but it actually originates from t
 ]
 ```
 
+## The `src` directory
+
+The directory names should be rather self explanatory.
+
+* `components`: We use [web components](https://www.webcomponents.org/) based on [LitElement](https://lit.dev/) for all complex UI additions
+* `features`: As the name suggests, all flashkill features are implemented here. This is where the content and background scripts for the different pages lie. For each page there is a single `content.ts` page which actually calls the feature initialization methods from the different feature scripts. When implementing a new feature make sure to execute it in the `content.ts` file. When adding the first feature for a new page, make sure to include the content, background, index files in the `webpack.config.js` and the `manifest.json`.
+* `model`: Holds interface definitions
+* `util`: Functions that are not feature or page specific
+
 # What to contribute
 
 We keep track of all the known issues on [this board](https://github.com/flashkillapp/flashkill/projects/1). By looking at the issues on the board you get an overview on what we already filtered out to be issues to be worked on and usually some clear description of what has to be done to fix the issue. We even mark issues with [good first issue](https://github.com/flashkillapp/flashkill/projects/1?card_filter_query=label%3A%22good+first+issue%22) if we consider an issue to be solvable without too much knowledge about the extension's code.
