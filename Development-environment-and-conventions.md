@@ -69,6 +69,10 @@ The directory names should be rather self explanatory.
 * `model`: Holds interface definitions
 * `util`: Functions that are not feature or page specific
 
+# Tools
+
+We recommend using [Visual Studio Code](https://code.visualstudio.com/) to develop this extension and include [recommended extensions](https://code.visualstudio.com/docs/editor/extension-marketplace#_recommended-extensions) and project wide [code snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets) for a better development experience.
+
 # What to contribute
 
 We keep track of all the known issues on [this board](https://github.com/flashkillapp/flashkill/projects/1). By looking at the issues on the board you get an overview on what we already filtered out to be issues to be worked on and usually some clear description of what has to be done to fix the issue. We even mark issues with [good first issue](https://github.com/flashkillapp/flashkill/projects/1?card_filter_query=label%3A%22good+first+issue%22) if we consider an issue to be solvable without too much knowledge about the extension's code.
@@ -79,8 +83,9 @@ You are of course also welcome to just code away and implement your own ideas an
 
 * If you start developing on a new issue, it might be a good idea to leave a comment, that you are looking into this and keep an eye on the conversation going forward.
 * Make sure you have the latest version of `flashkillapp/flashkill/master` and branch off from it with `git checkout -b [issue number]-short-description-of-the-issue`.
-* After you made changes to your code and want to commit them, please write [a descriptive commit message](https://chris.beams.io/posts/git-commit/).
-* It's good practice to make your branch a remote branch as soon as you do your first commit. To do so use `git push -u origin short-description-of-the-issue`. This will ensure that all future pushes on this local branch will go to the remote branch for this feature.
+* After you made changes to your code make sure that all our checks still pass. You can check this locally with `npm run lint`, `npm run type-check` and `npm run build`.
+* If everything looks fine, commit your changes with [a descriptive commit message](https://chris.beams.io/posts/git-commit/).
+* It's good practice to make your branch a remote branch as soon as you do your first commit. To do so use `git push -u origin [issue number]-short-description-of-the-issue`. This will ensure that all future pushes on this local branch will go to the remote branch for this feature.
 * If you are done and have tested the extension, you can create a pull request to the `flashkillapp/flashkill` repository. Visit `https://github.com/[your github username]/flashkill/branches` and click `New pull request`, on the remote branch you were working on. Make sure that you select `base repository: flashkillapp/flashkill` and `base: master`.
 * Give the pull request some short descriptive title and use the body to describe on a high level what changes you made. Be sure to include something like "Resolves #13" in the body if you worked on resolving issue 13.
 * After you created the pull request, we will take a look at your changes and hopefully be able to integrate them into the production version of the extension. 😃
