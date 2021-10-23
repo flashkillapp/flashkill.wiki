@@ -5,7 +5,7 @@
 * `TypeScript`, `HTML` and `CSS` knowledge will be useful
 * Know your way around the Browser debugging tools
 * Most of what you need to know about browser extensions is described below
-* The English language. You will have noticed by now, that we decided to keep everything, be it code, commit messages or documentation, in English. Even though the extension is only used by the German CS community, the contents of this repository could be helpful to anyone around the world. But only in English 😃.
+* The English language. You will have noticed by now, that we decided to keep everything, be it code, commit messages or documentation, in English. Even though the extension is only used by the German CS community, the contents of this repository could be helpful to anyone around the world. But only in English. 😃
 
 # Setup your flashkill development environment
 
@@ -73,7 +73,7 @@ The directory names should be rather self explanatory.
 
 We keep track of all the known issues on [this board](https://github.com/flashkillapp/flashkill/projects/1). By looking at the issues on the board you get an overview on what we already filtered out to be issues to be worked on and usually some clear description of what has to be done to fix the issue. We even mark issues with [good first issue](https://github.com/flashkillapp/flashkill/projects/1?card_filter_query=label%3A%22good+first+issue%22) if we consider an issue to be solvable without too much knowledge about the extension's code.
 
-You are of course also welcome to just code away and implement your own ideas and enhancements into the extension. Please let us know if you came up with something amazing 😮.
+You are of course also welcome to just code away and implement your own ideas and enhancements into the extension. Please let us know if you came up with something amazing. 😮
 
 # Commit your changes
 
@@ -83,4 +83,4 @@ You are of course also welcome to just code away and implement your own ideas an
 * It's good practice to make your branch a remote branch as soon as you do your first commit. To do so use `git push -u origin short-description-of-the-issue`. This will ensure that all future pushes on this local branch will go to the remote branch for this feature.
 * If you are done and have tested the extension, you can create a pull request to the `flashkillapp/flashkill` repository. Visit `https://github.com/[your github username]/flashkill/branches` and click `New pull request`, on the remote branch you were working on. Make sure that you select `base repository: flashkillapp/flashkill` and `base: master`.
 * Give the pull request some short descriptive title and use the body to describe on a high level what changes you made. Be sure to include something like "Resolves #13" in the body if you worked on resolving issue 13.
-* After you created the pull request, we will take a look at your changes and hopefully be able to integrate them into the production version of the extension 😃.
+* After you created the pull request, we will take a look at your changes and hopefully be able to integrate them into the production version of the extension. 😃
